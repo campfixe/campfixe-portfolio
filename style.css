@@ -1,0 +1,367 @@
+/* ===========================
+   CAMPFIXE WEBSITE
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    background:#090909;
+
+    color:white;
+
+    font-family:'Manrope',sans-serif;
+
+}
+
+
+/* NAVBAR */
+
+.navbar{
+
+    width:90%;
+
+    max-width:1300px;
+
+    margin:auto;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:25px 0;
+
+}
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+.logo img:first-child{
+
+    width:42px;
+
+    height:42px;
+
+    object-fit:contain;
+
+}
+
+.wordmark{
+
+    width:180px;
+
+    height:auto;
+
+}
+
+.nav-links{
+
+    display:flex;
+
+    list-style:none;
+
+    gap:40px;
+
+}
+
+.nav-links a{
+
+    color:white;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+}
+
+.nav-links a:hover{
+
+    color:#D4A44B;
+
+}
+
+
+/* HERO */
+
+.hero{
+
+    min-height:90vh;
+
+    display:flex;
+
+    align-items:center;
+
+}
+
+.hero-content{
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:auto;
+
+}
+
+.small-text{
+
+    color:#D4A44B;
+
+    text-transform:uppercase;
+
+    letter-spacing:3px;
+
+    margin-bottom:20px;
+
+}
+
+.hero h1{
+
+    font-size:70px;
+
+    line-height:1.15;
+
+    font-weight:700;
+
+}
+
+.hero h1 span{
+
+    color:#D4A44B;
+
+}
+
+.hero-description{
+
+    margin-top:35px;
+
+    max-width:650px;
+
+    font-size:20px;
+
+    color:#bdbdbd;
+
+    line-height:1.8;
+
+}
+
+.hero-buttons{
+
+    margin-top:50px;
+
+    display:flex;
+
+    gap:20px;
+
+}
+
+.primary-btn{
+
+    background:#D4A44B;
+
+    color:black;
+
+    padding:18px 34px;
+
+    border-radius:999px;
+
+    text-decoration:none;
+
+    font-weight:700;
+
+}
+
+.secondary-btn{
+
+    border:1px solid #D4A44B;
+
+    color:white;
+
+    padding:18px 34px;
+
+    border-radius:999px;
+
+    text-decoration:none;
+
+}
+
+/* =========================
+COMMON SECTION
+========================= */
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+section{
+    padding:100px 0;
+}
+
+.section-small{
+    color:#D4A44B;
+    text-transform:uppercase;
+    letter-spacing:3px;
+    font-size:14px;
+    margin-bottom:15px;
+}
+
+section h2{
+    font-size:48px;
+    margin-bottom:25px;
+}
+
+section p{
+    color:#bdbdbd;
+    line-height:1.8;
+}
+
+
+/* =========================
+ABOUT
+========================= */
+
+.about p{
+    max-width:750px;
+}
+
+
+/* =========================
+SERVICES
+========================= */
+
+.service-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:25px;
+
+    margin-top:50px;
+
+}
+
+.service-card{
+
+    background:#111;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:18px;
+
+    padding:35px;
+
+    transition:.35s;
+
+}
+
+.service-card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#D4A44B;
+
+}
+
+.service-card h3{
+
+    margin-bottom:15px;
+
+    color:#fff;
+
+}
+
+.service-card p{
+
+    color:#aaa;
+
+}
+
+
+/* =========================
+PORTFOLIO
+========================= */
+
+.portfolio-category{
+
+    margin-top:70px;
+
+}
+
+.portfolio-category h3{
+
+    margin-bottom:25px;
+
+}
+
+.portfolio-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+    gap:20px;
+
+}
+
+.portfolio-grid img,
+.portfolio-grid video{
+
+    width:100%;
+
+    border-radius:16px;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+    object-fit:cover;
+
+}
+
+.portfolio-grid img:hover,
+.portfolio-grid video:hover{
+
+    transform:scale(1.03);
+
+}
+
+
+/* =========================
+CONTACT
+========================= */
+
+.contact{
+
+    text-align:center;
+
+}
+
+.contact p{
+
+    max-width:700px;
+
+    margin:auto;
+
+    margin-bottom:40px;
+
+}
